@@ -1,0 +1,5 @@
+1.git clone https link
+git config --list
+git status 
+git add,
+git commit
