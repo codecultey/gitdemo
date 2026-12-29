@@ -14,3 +14,21 @@ git push
 git remote -v _to verify
 git branch _to check branch
 git branch -M main_to rename
+git checkout-b newbranchname _to createg
+git checkout branchname _to move
+git branch -d branchname _to delete( move out of current)
+way 1 from cla
+git diff <branchname>
+git merge <branchname>
+.way 2 from pull request
+git push feature1
+create pull request
+compare and add merge
+git pull origin main _fetch from remote repo
+..merge conflicts
+git merge otherbranchname 
+git reset <filename>
+git reset HEAD~1 (last commit)
+git reset <hash>
+git reset --hard<hash>
+git log history
